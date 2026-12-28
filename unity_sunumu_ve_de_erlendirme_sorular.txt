@@ -1,0 +1,139 @@
+================================================================================
+UNITY OYUN MOTORU SUNUMU VE DEĞERLENDİRME SORULARI
+================================================================================
+
+BÖLÜM 1: SUNUM İÇERİĞİ
+--------------------------------------------------------------------------------
+
+[Slayt 1] Unity Oyun Motoru
+- Gerçek Zamanlı 3D Platform
+- Tek proje ile 20'den fazla platforma uzanan modern geliştirme ekosistemi.
+
+[Slayt 2] Unity Nedir?
+- Çok Amaçlı Motor: 2D, 3D, VR ve AR desteği.
+- C# Programlama: Modern ve performanslı kodlama dili.
+- Bileşen Tabanlı Yapı: Esnek GameObject mimarisi.
+- Anlık Önizleme: Derleme beklemeden canlı test.
+
+[Slayt 3] Mobil Oyun Pazarındaki Liderlik
+- %70+: En popüler ilk 1.000 mobil oyunun Unity ile geliştirilme oranı.
+
+[Slayt 4] Temel Mimarisi
+- Scene ve Prefab: Yeniden kullanılabilir oyun nesneleri.
+- Render Pipeline: URP ve HDRP grafik motorları.
+- Fizik ve Ses: Entegre PhysX ve uzamsal ses.
+
+[Slayt 5] C# ve Geliştirici Araçları
+- Güçlü Tip Güvenliği: Hızlı hata ayıklama.
+- IDE Desteği: Visual Studio ve Rider uyumu.
+- Zengin Kütüphane: Geniş .NET ekosistemi.
+- Özel Editör Araçları: Hızlı iş akışı otomasyonu.
+
+[Slayt 6] Unity 6 Performans Artışı (Unity 2022 LTS'e kıyasla)
+- Derleme (Build) Hızı: +%35
+- Editör Açılış Süresi: +%33
+- Çalışma Zamanı FPS: +%29
+- Bellek Kullanımı: -%25
+
+[Slayt 7] Çoklu Platform Desteği
+- Mobil: iOS ve Android optimizasyonu.
+- PC ve Konsol: Windows, macOS, PlayStation, Xbox.
+- VR ve AR: Meta Quest ve Apple Vision Pro.
+- WebGL: Tarayıcıda kurulumsuz deneyim.
+
+[Slayt 8] Oyun Dışı Kullanım Alanları
+- Mimarlık: İnteraktif 3D yapı gezintileri.
+- Otomotiv: Dijital ikiz ve simülasyon.
+- Sinema: Gerçek zamanlı sanal prodüksiyon.
+- Eğitim: VR tabanlı güvenli pratik ortamları.
+
+[Slayt 9] Lisanslama Modelleri (2026)
+- Unity Personal (Ücretsiz): Yıllık $200K altı gelir sınırı, tüm temel motor özellikleri, isteğe bağlı açılış ekranı.
+- Unity Pro ($2.310 / yıl): Yıllık $200K üstü gelir için, öncelikli teknik destek, gelişmiş bulut ve takım araçları.
+
+[Slayt 10] Oyun Motoru Karşılaştırması
+- Kodlama Dili: Unity (C#) | Unreal Engine 5 (C++ / Blueprints) | Godot 4 (GDScript / C#)
+- Güçlü Yönü: Unity (Mobil ve 2D/3D denge) | Unreal Engine 5 (Fotogerçekçi AAA grafik) | Godot 4 (Hafif ve açık kaynak)
+- Öğrenme Eğrisi: Unity (Kolay / Orta) | Unreal Engine 5 (Zor) | Godot 4 (Çok Kolay)
+- Lisans Modeli: Unity ($200K altı ücretsiz) | Unreal Engine 5 ($1M üstü %5 pay) | Godot 4 (Tamamen ücretsiz - MIT)
+- Pazar Payı / Ekosistem: Unity (En geniş Asset Store) | Unreal Engine 5 (Büyük stüdyo standardı) | Godot 4 (Hızlı büyüyen topluluk)
+
+[Slayt 11] Oyun Geliştirme Süreci (Unity)
+01. Prototipleme: Hızlı mekanik testleri.
+02. Üretim: Modelleme ve C# kodlama.
+03. Optimizasyon: FPS ve bellek iyileştirme.
+04. Yayınlama: 20+ platforma tek tıkla derleme.
+
+[Slayt 12] Ekosistem ve Topluluk Gücü
+- 100K+ Asset Store Paketi
+- 1.5M+ Aktif Geliştirici
+- 20+ Desteklenen Platform
+
+
+BÖLÜM 2: DEĞERLENDİRME SORULARI
+--------------------------------------------------------------------------------
+
+1. Bir Rigidbody bileşenine sahip nesnenin hareketini FixedUpdate içinde doğrudan transform.position değiştirerek güncellemek, fizik motoru açısından ne tür bir soruna yol açar?
+A) Fizik çözücüsünün ihlali ve penetrasyon
+B) OnCollisionStay olayının tamamen kapanması
+C) Time.fixedDeltaTime değerinin sıfırlanması
+D) Nesnenin Kinematic moda geçmesi
+
+2. Bir nesnenin OnTriggerEnter olayının tetiklenebilmesi için iki Collider bileşeninden en az birinde hangi yapılandırma zorunludur?
+A) Convex seçeneğinin kapalı olması
+B) Is Trigger seçeneğinin aktif olması
+C) Static işaretinin bulunması
+D) Physics Material atanmış olması
+
+3. Bir Coroutine içinde yield return null; ifadesi kullanıldığında yürütme hangi noktada ve ne zaman devam eder?
+A) Aynı karede LateUpdate sonrasında
+B) Bir sonraki FixedUpdate başında
+C) Bir sonraki Update öncesinde
+D) Sahne yeniden yüklendikten sonra
+
+4. Sıkça oluşturulan ve yok edilen mermi nesneleri için Instantiate ve Destroy yerine Object Pooling kullanmanın temel kazanımı nedir?
+A) GPU draw call sayısını sıfıra indirmek
+B) GC kaynaklı takılmaların azalması
+C) Rigidbody ihtiyacını ortadan kaldırmak
+D) Shader derleme süresini kısaltmak
+
+5. Sahnedeki bir MonoBehaviour devre dışı bırakıldığında (enabled = false), aşağıdaki yaşam döngüsü metotlarından hangisi çağrılmaya devam eder?
+A) Update
+B) FixedUpdate
+C) OnApplicationPause
+D) OnTriggerStay
+
+6. ScriptableObject varlıklarının sahne nesnelerine kıyasla veri paylaşımında öne çıkan özelliği nedir?
+A) Her karede otomatik ağ senkronizasyonu yapması
+B) Sahne yüklemesinden bağımsız veri saklama
+C) Doğrudan MeshRenderer olmadan çizim yapabilmesi
+D) Garbage Collector'a hiç uğramadan new ile kopyalanması
+
+7. Bir Canvas içinde yalnızca tek bir metnin her karede değişmesi durumunda, UI yeniden oluşturma (rebuild) maliyetini sınırlamak için en doğru yaklaşım nedir?
+A) Pixel Perfect seçeneğini kapatmak
+B) Dinamik metni ayrı bir alt Canvas içine almak
+C) GraphicRaycaster bileşenini silmek
+D) Canvas Scaler modunu Constant Pixel Size yapmak
+
+8. Addressables sisteminde bir grubun güncelleme modunu Can Change Post Release olarak ayarlamak ne sağlar?
+A) Sadece Editor içinde asset yüklemeyi
+B) Yayın sonrası katalog ve içerik yaması
+C) Tüm bundle'ları RAM'de kalıcı kilitlemeyi
+D) C# script'lerini sunucudan hot-reload etmeyi
+
+9. Bir Animator kontrolöründe geçiş süresini sıfırlayıp hedef duruma anında atlamak yerine CrossFade kullanmanın avantajı nedir?
+A) İki animasyon arasında ağırlıklı karışım
+B) Kemik (bone) hiyerarşisini otomatik budama
+C) Root Motion'ı devre dışı bırakma
+D) Frame rate bağımsızlığını kaldırma
+
+10. IL2CPP arka ucu ile derlenen bir projede, çalışma zamanında dinamik System.Reflection.Emit kullanımının başarısız olmasının temel nedeni nedir?
+A) C# generics desteğinin bulunmaması
+B) AOT derlemede yeni tip üretilememesi
+C) Managed heap boyutunun sabit olması
+D) Unsafe blokların yasaklanması
+
+
+BÖLÜM 3: CEVAP ANAHTARI
+--------------------------------------------------------------------------------
+1: A | 2: B | 3: C | 4: B | 5: C | 6: B | 7: B | 8: B | 9: A | 10: B
